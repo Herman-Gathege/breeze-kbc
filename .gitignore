@@ -1,0 +1,21 @@
+# Secrets — never commit these
+.env
+.env.bak.*
+.env.*.bak
+docker/secrets/*
+!docker/secrets/.gitkeep
+
+# Backup files created by guided-setup.sh
+*.bak.*
+*.bak
+
+# Local runtime data
+data/
+*.log
+*.pid
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

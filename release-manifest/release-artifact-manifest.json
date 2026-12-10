@@ -1,0 +1,452 @@
+{
+  "assets": [
+    {
+      "edition": "self-host",
+      "name": "Breeze Installer.app.zip",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "c6ae060fc220f6d52039604c52055038777340a8a1e45c9482f4205ad78ecd79",
+      "size": 81295053
+    },
+    {
+      "edition": "self-host",
+      "minOs": "12.0",
+      "name": "breeze-agent-darwin-amd64",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "747c49cc36920c101415a74746a2dee664cc6dc6759317f1e0bf2fd0f121136c",
+      "size": 35856192
+    },
+    {
+      "edition": "self-host",
+      "intendedUse": "signing-input",
+      "name": "breeze-agent-darwin-amd64-unsigned",
+      "platformTrust": "none",
+      "sha256": "f256ba77bc5242e179e51e4606940c9428fabc04e56ae57f2b19ab7b24a9c86a",
+      "size": 35558400
+    },
+    {
+      "edition": "self-host",
+      "minOs": "12.0",
+      "name": "breeze-agent-darwin-amd64.pkg",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "449dae2013bd2f63d2b2cbbf22397396cdd86335b7d82a6e5d29e117e293973f",
+      "signingIdentity": "Developer ID Installer: LanternOps LLC (D8W6N2JYMA)",
+      "signingTeamId": "D8W6N2JYMA",
+      "size": 42990868
+    },
+    {
+      "edition": "self-host",
+      "minOs": "12.0",
+      "name": "breeze-agent-darwin-arm64",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "85ef9e1b0492d2214cda6416a7359d37eadc7b85a40c3b9138fd34d28e97744c",
+      "size": 32812480
+    },
+    {
+      "edition": "self-host",
+      "intendedUse": "signing-input",
+      "name": "breeze-agent-darwin-arm64-unsigned",
+      "platformTrust": "none",
+      "sha256": "0997dd7403a2f6527065582350da14f743e21b030cd2a11771be8fdac943c396",
+      "size": 32984402
+    },
+    {
+      "edition": "self-host",
+      "minOs": "12.0",
+      "name": "breeze-agent-darwin-arm64.pkg",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "44c506683d08d1288f38b982200aa9e37f31c4e7f975295fb6ce2102d744028f",
+      "signingIdentity": "Developer ID Installer: LanternOps LLC (D8W6N2JYMA)",
+      "signingTeamId": "D8W6N2JYMA",
+      "size": 38286623
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-agent-linux-amd64",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "5b189d6160e4fc752628cfc86b5e26373dfa1d339816be37c44708267a98cf81",
+      "size": 34451721
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-agent-linux-arm64",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "4d7335dbeab02eba28f3095edf879959033f1211fef7ccf494c74d94e5f97c85",
+      "size": 31785225
+    },
+    {
+      "edition": "self-host",
+      "intendedUse": "signing-input",
+      "name": "breeze-agent-windows-amd64-unsigned.exe",
+      "platformTrust": "none",
+      "sha256": "94ceff13110ea43bb5ed99c0a2a7c6a5203dd45386233442b26cac0ec146bab1",
+      "size": 37519360
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-agent-windows-amd64.exe",
+      "platformTrust": "none",
+      "sha256": "94ceff13110ea43bb5ed99c0a2a7c6a5203dd45386233442b26cac0ec146bab1",
+      "size": 37519360
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-agent.msi",
+      "platformTrust": "none",
+      "sha256": "c28c178bb2743f73dc9d6d3b7a6106217895f3222c39be3925951985d090499a",
+      "size": 45195264
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-api.tar.gz",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "45514a8aa3a5f2faf7dc8ef7c2b28a34bf92acc3485176766a44496729bf6d78",
+      "size": 25390191
+    },
+    {
+      "edition": "self-host",
+      "minOs": "12.0",
+      "name": "breeze-backup-darwin-amd64",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "a1a0651549b10bf0bb2a3d201ddb1a60ef7e33f751e0731902afaf52e0f6bf68",
+      "size": 56536192
+    },
+    {
+      "edition": "self-host",
+      "intendedUse": "signing-input",
+      "name": "breeze-backup-darwin-amd64-unsigned",
+      "platformTrust": "none",
+      "sha256": "bc5e82a31465355540065d439159fb9b36e651f90ee4240b50c0e28437e3d1d0",
+      "size": 56078752
+    },
+    {
+      "edition": "self-host",
+      "minOs": "12.0",
+      "name": "breeze-backup-darwin-arm64",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "f3f6c12429b69c50b5e98fff2294d17cd490a17b4031d331a98b9725c83f6daf",
+      "size": 52029840
+    },
+    {
+      "edition": "self-host",
+      "intendedUse": "signing-input",
+      "name": "breeze-backup-darwin-arm64-unsigned",
+      "platformTrust": "none",
+      "sha256": "d29563762eda6df0f29e7ee201c9e702197c4cbd838b4814eca9241533d6ce4a",
+      "size": 52314818
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-backup-linux-amd64",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "c31b9587dbf97b7a91f257d2684ac675056d0d859b027f1fe185bddf535fe072",
+      "size": 56017058
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-backup-linux-arm64",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "661265bdc32063a345811d400d106b500f279af1946ef9f41adeb41a8f187110",
+      "size": 51904674
+    },
+    {
+      "edition": "self-host",
+      "intendedUse": "signing-input",
+      "name": "breeze-backup-windows-amd64-unsigned.exe",
+      "platformTrust": "none",
+      "sha256": "30f037e68ba93958db5d4dce16e387cfd37631e36d6c0105585832ee961f0d2e",
+      "size": 58191360
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-backup-windows-amd64.exe",
+      "platformTrust": "none",
+      "sha256": "30f037e68ba93958db5d4dce16e387cfd37631e36d6c0105585832ee961f0d2e",
+      "size": 58191360
+    },
+    {
+      "edition": "self-host",
+      "minOs": "12.0",
+      "name": "breeze-desktop-helper-darwin-amd64",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "0e4ca0dcc38f612682cff43f9a514acfb0e4f014a46135afa2e2647beb3c7213",
+      "size": 15495536
+    },
+    {
+      "edition": "self-host",
+      "intendedUse": "signing-input",
+      "name": "breeze-desktop-helper-darwin-amd64-unsigned",
+      "platformTrust": "none",
+      "sha256": "b3a9e668b97abe02726ea9a56133163e157618a8f5d2ea837368f4c12e49f59d",
+      "size": 15356224
+    },
+    {
+      "edition": "self-host",
+      "minOs": "12.0",
+      "name": "breeze-desktop-helper-darwin-arm64",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "4803178f5ccc0a868f04f73dd8dc73a52067192ea22e4d9f8b288f2cf32292fa",
+      "size": 14241792
+    },
+    {
+      "edition": "self-host",
+      "intendedUse": "signing-input",
+      "name": "breeze-desktop-helper-darwin-arm64-unsigned",
+      "platformTrust": "none",
+      "sha256": "56b14a495337fc4d90830b341da31840892d70c5a76d633726a87ea09d2d239c",
+      "size": 14305762
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-helper-linux.AppImage",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "78b360a5743a5b37fb1b73b57f24f67d582fea2b9265bf9ad88e514bb42979a5",
+      "size": 84871672
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-helper-macos.dmg",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "a448aa749ae6c04b7a556f9e43befc56fbf90f149d84231251c0b60c18f4581c",
+      "size": 12878644
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-helper-windows.msi",
+      "platformTrust": "windows-authenticode-required",
+      "sha256": "1d2104aa3f1802cf5be7a42a32418906357946410f74fb8e88ab6975f2888906",
+      "signingProvider": "sslcom",
+      "size": 6275072
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-recovery-linux-amd64.iso",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "0248cfda7b7dfb3b20142782565f90b7d7237e54fda67c23810b92eb322d514b",
+      "size": 743329792
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-recovery-linux-amd64.iso.sha256",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "e3156cbdaa4b4c795228becc9cc4143967ecc7417798053a1ed268ad826d0df8",
+      "size": 98
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-recovery-linux-arm64.iso",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "6c742b533df754c60cf7d4241fc6725e43aa5efc83ccee0b8d43e7043a6f9c7f",
+      "size": 653066240
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-recovery-linux-arm64.iso.sha256",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "ff8045225cab7d7100c9f2f54f1e62f314abd8ae4dad8b81c6ca3e67a32d2bb2",
+      "size": 98
+    },
+    {
+      "edition": "self-host",
+      "intendedUse": "signing-input",
+      "name": "breeze-user-helper-windows-amd64-unsigned.exe",
+      "platformTrust": "none",
+      "sha256": "d2ef15e33ad546f51495a1bcb1a8048a1dd5efba8ff18d925dc6f31e64c9ebda",
+      "size": 37519360
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-user-helper-windows-amd64.exe",
+      "platformTrust": "none",
+      "sha256": "d2ef15e33ad546f51495a1bcb1a8048a1dd5efba8ff18d925dc6f31e64c9ebda",
+      "size": 37519360
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-viewer-linux.AppImage",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "f9836b1e4183869cd3403efcf5e6a7e77cd081d080add7f58dfd3a741c60e0bb",
+      "size": 85633528
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-viewer-linux.AppImage.sig",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "fff362e77ed9f0aeccd721d64699ac0561dc9dbb73aba43426c9b84c0924f4f0",
+      "size": 452
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-viewer-macos.app.tar.gz",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "e0fdd0cdcebc500b3c1ec837289e0b1bd365f4915c49baab7e5232c633b620fe",
+      "size": 12607838
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-viewer-macos.app.tar.gz.sig",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "70d23db280e415c8a588294cfb432cc3e02ee3b6adcdb3279f292b0abbcf95a8",
+      "size": 436
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-viewer-macos.dmg",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "d2c15bb867a0675f31bd3823592b4ca686ba67b4923e96a2541e2663472257bb",
+      "size": 12412476
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-viewer-windows.msi",
+      "platformTrust": "windows-authenticode-required",
+      "sha256": "bbfe3ccef85052e2da78edc73f1c8ab95a26304f1d866c839f2338b28aafe819",
+      "signingProvider": "sslcom",
+      "size": 5922816
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-viewer-windows.msi.zip",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "2e62b2c592914bc33420b333a3d68026eb8023420831f169a34695fe7a22a259",
+      "size": 5922964
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-viewer-windows.msi.zip.sig",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "e06eb12ca0bb7849b92b307f1b240f771ea6af1f0f878134dc86b14ee946c101",
+      "size": 420
+    },
+    {
+      "edition": "self-host",
+      "minOs": "12.0",
+      "name": "breeze-watchdog-darwin-amd64",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "e5867ba9c2a35f86a76f8647a59e3ef3c3049c5589bd24ff87da130be933bf77",
+      "size": 9404656
+    },
+    {
+      "edition": "self-host",
+      "intendedUse": "signing-input",
+      "name": "breeze-watchdog-darwin-amd64-unsigned",
+      "platformTrust": "none",
+      "sha256": "956deece3f8688bdcd7acb9e92878a0a6fd1fab363f6642ca6edca928bfc90dd",
+      "size": 9312592
+    },
+    {
+      "edition": "self-host",
+      "minOs": "12.0",
+      "name": "breeze-watchdog-darwin-arm64",
+      "platformTrust": "macos-developer-id-notarization-required",
+      "sha256": "d5f04de882114dc7fc0093fcfe4198a65a287e7d5cf96c604cd9cba6b9662393",
+      "size": 8586256
+    },
+    {
+      "edition": "self-host",
+      "intendedUse": "signing-input",
+      "name": "breeze-watchdog-darwin-arm64-unsigned",
+      "platformTrust": "none",
+      "sha256": "4f17a3cac20697e64408a57a4a1af40d1f43aa80d9b8ae1dd326142894766794",
+      "size": 8617186
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-watchdog-linux-amd64",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "c23a5fac2dc4f6440063c21e643b8f6eb2e5dcc23b3072413b5e0cef28d5f0d6",
+      "size": 9064610
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-watchdog-linux-arm64",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "13d9b6a8d16a0dc373beff273d3d4a9e903e4d779968f7f047e6a7e142ba3594",
+      "size": 8323234
+    },
+    {
+      "edition": "self-host",
+      "intendedUse": "signing-input",
+      "name": "breeze-watchdog-windows-amd64-unsigned.exe",
+      "platformTrust": "none",
+      "sha256": "e9840ca0154aeb7c6291c4e3b3729c4abb9aabf759f0d7576a4f348d9481ff34",
+      "size": 9723392
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-watchdog-windows-amd64.exe",
+      "platformTrust": "none",
+      "sha256": "e9840ca0154aeb7c6291c4e3b3729c4abb9aabf759f0d7576a4f348d9481ff34",
+      "size": 9723392
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-web.tar.gz",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "a8bfe5e984c801864731dc3f823f3020b77cf9e8bccefe836cae6041cac7cf4e",
+      "size": 27370667
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-yara-builtin-report.json",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "7a240fefa26b8aac43fabd3096820134eaf514f9dfd1627531c80f19a1c54130",
+      "size": 990403
+    },
+    {
+      "edition": "self-host",
+      "name": "breeze-yara-builtin.json",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "936b1acea1b4cc1004806fb98f557f6dc90cbaa762eea77bc4d62b9b611aa19c",
+      "size": 885261
+    },
+    {
+      "edition": "self-host",
+      "name": "latest.json",
+      "platformTrust": "release-workflow-produced",
+      "sha256": "e43e029509955f5934e3ddfc9d1d1285ae1d2615dec6f3fce43e7a51a87e1591",
+      "size": 2574
+    }
+  ],
+  "images": [
+    {
+      "digest": "sha256:e356045f4e9072e016fe60a98af67a827a44c2ff3cb2390c091ddbcc80572e6d",
+      "name": "api",
+      "repository": "ghcr.io/lanternops/breeze/api"
+    },
+    {
+      "digest": "sha256:fa17bd6aeb8fcf733c49a1963915e7359f485616362ee6ef3a1da9773bfd454a",
+      "name": "binaries",
+      "repository": "ghcr.io/lanternops/breeze/binaries"
+    },
+    {
+      "digest": "sha256:ed3b7581eba14b98f661d140c209a3d42ddb853f30aee3fc16e8d2061d872a4b",
+      "name": "m365-communications-executor",
+      "repository": "ghcr.io/lanternops/breeze/m365-communications-executor"
+    },
+    {
+      "digest": "sha256:3c0b98118faf82e7f5da102ff2f85c4595730b034d4071c90e20711132b12852",
+      "name": "m365-graph-actions-executor",
+      "repository": "ghcr.io/lanternops/breeze/m365-graph-actions-executor"
+    },
+    {
+      "digest": "sha256:cb446d42926ab066489c5105a7d1186d270830cd954e1a5aa3de237210b19484",
+      "name": "m365-graph-read-executor",
+      "repository": "ghcr.io/lanternops/breeze/m365-graph-read-executor"
+    },
+    {
+      "digest": "sha256:a75f18d45b4588bcf786b62e664fb028f16f7f0372fd28d8c526a57510d0e846",
+      "name": "portal",
+      "repository": "ghcr.io/lanternops/breeze/portal"
+    },
+    {
+      "digest": "sha256:83e7e7be2bb04d717082869b368fd7eff5b2e06b75cd2c35f5ad84332a84f8c8",
+      "name": "web",
+      "repository": "ghcr.io/lanternops/breeze/web"
+    }
+  ],
+  "release": "v0.131.0",
+  "releaseKind": "full",
+  "repository": "LanternOps/breeze",
+  "schemaVersion": 1,
+  "sourceCommit": "b9ad270fb6a12c04a6f9c2f8d6bb4ef600017504"
+}
